@@ -1,4 +1,4 @@
-# Payroll Management System (Spring Boot MVC)
+# Employee Payroll System (Spring Boot MVC)
 
 ## Overview
 
