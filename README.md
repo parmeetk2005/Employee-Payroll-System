@@ -32,17 +32,14 @@ This project demonstrates the use of Spring Boot for building enterprise-style w
 
 ## Project Structure
 
-springboot-payroll-main/
-│
-├── src/main/java/com/example/pay/
-│ ├── PayApplication.java → Main Spring Boot entry point
-│ └── amt.java → Payroll calculation logic
-│
-├── src/test/java/com/example/pay/
-│ └── PayApplicationTests.java → Test class
-│
-├── pom.xml → Maven dependencies
-└── HELP.md → Spring Boot documentation
+| Folder Path                               | File Name                  | Responsibility                              |
+|-------------------------------------------|----------------------------|----------------------------------------------|
+| `src/main/java/com/example/pay/`         | `PayApplication.java`      | Main Spring Boot application entry point     |
+| `src/main/java/com/example/pay/`         | `amt.java`                 | Payroll salary calculation logic             |
+| `src/test/java/com/example/pay/`         | `PayApplicationTests.java` | Unit test class                             |
+| Root                                      | `pom.xml`                  | Maven dependencies and build configuration   |
+| Root                                      | `HELP.md`                  | Spring Boot generated documentation          |
+
 
 
 ---
