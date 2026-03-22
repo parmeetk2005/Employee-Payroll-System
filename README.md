@@ -25,7 +25,6 @@ This project demonstrates the use of Spring Boot for building enterprise-style w
 - Spring Boot
 - Spring MVC
 - Maven
-- Thymeleaf/JSP (for views)
 - JUnit (testing)
 
 ---
